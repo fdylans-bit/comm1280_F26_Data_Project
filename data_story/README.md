@@ -6,11 +6,11 @@ The data story explores the relationship between a song's highest Billboard Hot 
 
 ## Blog
 
-- `blog_post.md` — A standalone written data story introducing the research question, explaining the dataset and methodology, presenting the major findings, and discussing notable exceptions.
+- `blog_post.md` — A standalone data story introducing the research question, explaining the dataset and methodology, presenting the major findings, and discussing notable exceptions.
 
 ## Creative Output
 
-- `creative_output/` — Contains the creative project presenting the findings in an engaging visual or interactive format.
+- `creative_output/` — Contains the creative project presenting the findings in a visual format.
 
 ## Figures
 
