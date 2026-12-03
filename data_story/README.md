@@ -14,12 +14,13 @@ The data story explores the relationship between a song's highest Billboard Hot 
 
 ## Figures
 
-- `figures/` — Contains visualizations used to communicate the analysis, including:
-  - Distribution of chart appearances
-  - Relationship between peak position and chart longevity
-  - Average longevity across peak-position groups
-  - Individual song chart trajectories
-  - Comparison of notable exceptions
+- `figures/` — Contains all seven visualizations generated during the data analysis process. These figures support the data story by illustrating:
+  - The distribution of song chart appearances.
+  - The relationship between peak chart position and chart longevity.
+  - Differences in average chart appearances across peak-position groups.
+  - Individual song chart trajectories over time.
+  - Comparisons between songs that achieved high peak positions but had short chart runs and songs that achieved longevity without reaching the Top 25.
+  - Additional patterns and exceptions identified through the exploratory analysis.
 
 ## Main Finding
 
