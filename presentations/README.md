@@ -1,22 +1,28 @@
-## Presentations for COMM1280 Final Data Project
+# Presentations
 
-* This folder should contain the subfolders and files for your project presentation.
+This folder contains the presentations created for, "Beyond the Peak: What Determines a Song's Longevity on the Billboard Hot 100?"
 
-### Initial Presentation
+## Initial Presentation
 
-* The presentation should have 3-5 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data are you using, how did you collect it and what are its dimensions?
-  3. What are your planned analyses and/or any initial findings.
+The initial presentation introduces the project's research question, hypothesis, dataset, and planned analysis.
 
-### Final Presentation
+It covers:
+- Research question and hypothesis
+- Billboard Hot 100 data source and collection process
+- Dataset dimensions and variables
+- Planned exploratory analyses and initial findings
 
-* The presentation should have 5-8 slides that cover:
-  1. What is your research question and hypothesis?
-  2. What data did you use, how did you acquire and clean it and what are its dimensions?
-  3. What analyses did you carry out?
-  4. What are your key findings so far?
-  5. Next steps before final submission.
+## Final Presentation
 
+The final presentation summarizes the completed data project and its key findings.
 
-* Update this README file to describe the presentations.
+It covers:
+- Research question and hypothesis
+- Data acquisition, cleaning, and dataset dimensions
+- Exploratory and statistical analyses
+- Key findings about the relationship between peak chart position and chart appearances
+- Remaining steps before final submission
+
+## Project Focus
+
+The project examines whether a song's peak position on the Billboard Hot 100 predicts how many chart appearances it accumulates during the study period, January 2016 through December 2026.
